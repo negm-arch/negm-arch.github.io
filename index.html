@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قسم هندسة العمارة — جامعة الأزهر | Architecture Department, Al-Azhar University</title>
+<meta name="description" content="الموقع الرسمي لقسم هندسة العمارة بجامعة الأزهر: معرض أعمال الطلاب، الإعلانات، وبوت أرشيف عمارة الأزهر وقناة إعلانات عمارة.">
+<meta name="keywords" content="قسم هندسة العمارة, جامعة الأزهر, عمارة الأزهر, معرض العمارة, أرشيف عمارة الأزهر">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <img src="images/logo.jpg" alt="شعار قسم العمارة جامعة الأزهر" class="logo">
+  <h1>قسم هندسة العمارة</h1>
+  <p class="sub">جامعة الأزهر — حيث تبدأ الفكرة وتتحول إلى عمارة</p>
+  <p class="en">ARCHITECTURE DEPT. — AL-AZHAR UNIVERSITY</p>
+  <nav>
+    <a href="#about">عن القسم</a><a href="#gallery">المعرض</a><a href="#news">الإعلانات</a><a href="#links">لينكات مهمة</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>عن القسم</h2>
+  <p>قسم هندسة العمارة بكلية الهندسة جامعة الأزهر، مساحة تجمع الفكرة بالتطبيق: تصميم وإبداع ومعرفة، من أول خط تبدأ رحلة المعماري.</p>
+</section>
+
+<section id="gallery">
+  <h2>معرض أعمال الطلاب</h2>
+  <div class="grid">
+    <img src="images/gallery-1.jpg" alt="لوحة مشروع فيلا"><img src="images/gallery-2.jpg" alt="لوحة تصميم معماري"><img src="images/gallery-3.jpg" alt="مشروع فيلا">
+    <img src="images/gallery-4.jpg" alt="لوحة فيلا"><img src="images/gallery-5.jpg" alt="مسقط وواجهة"><img src="images/gallery-6.jpg" alt="مشروع فيلا">
+    <img src="images/gallery-7.jpg" alt="لوحة قسم العمارة"><img src="images/gallery-8.jpg" alt="مشروع فيلا"><img src="images/gallery-9.jpg" alt="لوحة معرض القسم">
+  </div>
+</section>
+
+<section id="news">
+  <h2>الإعلانات</h2>
+  <p>تابع أحدث إعلانات القسم والمواعيد والامتحانات على قناة إعلانات عمارة الأزهر.</p>
+</section>
+
+<section id="links">
+  <h2>لينكات مهمة</h2>
+  <a class="btn" href="https://t.me/data1st_bot">بوت أرشيف عمارة الأزهر</a>
+  <a class="btn" href="https://t.me/arch_azhar">قناة إعلانات عمارة الأزهر</a>
+</section>
+
+<footer>قسم هندسة العمارة — جامعة الأزهر<br><span>NEGM</span></footer>
+<script>
+// تكبير صورة المعرض عند الضغط عليها
+document.querySelectorAll('.grid img').forEach(img=>img.onclick=()=>window.open(img.src));
+</script>
+</body>
+</html>
