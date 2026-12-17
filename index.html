@@ -4,50 +4,142 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>قسم هندسة العمارة — جامعة الأزهر | Architecture Department, Al-Azhar University</title>
-<meta name="description" content="الموقع الرسمي لقسم هندسة العمارة بجامعة الأزهر: معرض أعمال الطلاب، الإعلانات، وبوت أرشيف عمارة الأزهر وقناة إعلانات عمارة.">
-<meta name="keywords" content="قسم هندسة العمارة, جامعة الأزهر, عمارة الأزهر, معرض العمارة, أرشيف عمارة الأزهر">
+<meta name="description" content="الموقع الرسمي لقسم هندسة العمارة بجامعة الأزهر: معرض أعمال ومشروعات طلاب القسم.">
+<meta name="keywords" content="قسم هندسة العمارة, جامعة الأزهر, عمارة الأزهر, معرض العمارة">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
-  <img src="images/logo.jpg" alt="شعار قسم العمارة جامعة الأزهر" class="logo">
-  <h1>قسم هندسة العمارة</h1>
-  <p class="sub">جامعة الأزهر — حيث تبدأ الفكرة وتتحول إلى عمارة</p>
-  <p class="en">ARCHITECTURE DEPT. — AL-AZHAR UNIVERSITY</p>
-  <nav>
-    <a href="#about">عن القسم</a><a href="#gallery">المعرض</a><a href="#news">الإعلانات</a><a href="#links">لينكات مهمة</a>
-  </nav>
+
+<!--
+  هيكل الموقع قابل للتوسع:
+  لإضافة أي قسم جديد لاحقاً (حتى 100 قسم):
+  1) انسخ قالب <section class="section" id="..."> داخل <main>
+  2) أضف لينك واحد في <nav class="nav-links"> بنفس الـ id
+  3) لا حاجة لتعديل style.css — كل الأقسام تستخدم نفس الكلاسات
+-->
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <span>كلية الهندسة — جامعة الأزهر</span>
+    <span class="topbar-en" dir="ltr">AL-AZHAR UNIVERSITY · FACULTY OF ENGINEERING</span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#home">
+      <img src="images/logo.jpg" alt="شعار قسم هندسة العمارة">
+      <span class="brand-text"><strong>قسم هندسة العمارة</strong><small>جامعة الأزهر</small></span>
+    </a>
+    <!-- روابط الأقسام: أضف رابطاً هنا عند إضافة أي قسم جديد -->
+    <nav class="nav-links" aria-label="التنقل الرئيسي">
+      <a href="#about">عن القسم</a>
+      <a href="#gallery">المعرض</a>
+    </nav>
+    <a class="btn btn-dark nav-cta" href="https://t.me/data1st_bot" target="_blank" rel="noopener">بوت الأرشيف</a>
+  </div>
 </header>
 
-<section id="about">
-  <h2>عن القسم</h2>
-  <p>قسم هندسة العمارة بكلية الهندسة جامعة الأزهر، مساحة تجمع الفكرة بالتطبيق: تصميم وإبداع ومعرفة، من أول خط تبدأ رحلة المعماري.</p>
-</section>
+<main id="home">
 
-<section id="gallery">
-  <h2>معرض أعمال الطلاب</h2>
-  <div class="grid">
-    <img src="images/gallery-1.jpg" alt="لوحة مشروع فيلا"><img src="images/gallery-2.jpg" alt="لوحة تصميم معماري"><img src="images/gallery-3.jpg" alt="مشروع فيلا">
-    <img src="images/gallery-4.jpg" alt="لوحة فيلا"><img src="images/gallery-5.jpg" alt="مسقط وواجهة"><img src="images/gallery-6.jpg" alt="مشروع فيلا">
-    <img src="images/gallery-7.jpg" alt="لوحة قسم العمارة"><img src="images/gallery-8.jpg" alt="مشروع فيلا"><img src="images/gallery-9.jpg" alt="لوحة معرض القسم">
+  <!-- ===== الرئيسية ===== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> حيث تبدأ الفكرة… وتتحول إلى عمارة</p>
+        <h1>قسم هندسة<br>العمارة</h1>
+        <p class="hero-en" dir="ltr">ARCHITECTURE DEPARTMENT — AL-AZHAR UNIVERSITY</p>
+        <p class="lead">مساحة تجمع الفكرة بالتطبيق: تصميم وإبداع ومعرفة، من أول خط تبدأ رحلة المعماري.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold btn-hero" href="#gallery">شاهد المعرض</a>
+          <a class="btn btn-outline" href="#about">عن القسم</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <figure class="hero-main"><img src="images/gallery-6.jpg" alt="لوحة مشروع فيلا من أعمال طلاب القسم"></figure>
+        <figure class="hero-small"><img src="images/gallery-4.jpg" alt="لوحة تصميم معماري"></figure>
+        <div class="hero-badge"><img src="images/logo.jpg" alt=""><span>تصميم · إبداع · معرفة</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== عن القسم ===== -->
+  <section class="section" id="about">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow"><span></span> عن القسم</p>
+        <h2>نصنع الفكرة…<br>ونبني المستقبل</h2>
+        <p class="body-text">قسم هندسة العمارة بكلية الهندسة جامعة الأزهر يجمع بين الأصالة والمعاصرة: دراسة أكاديمية رصينة، وتدريب عملي على التصميم، وبيئة تشجع الطالب على الإبداع من أول سنة حتى مشروع التخرج.</p>
+        <div class="values">
+          <div class="value"><strong>تصميم</strong><p>فكرة واضحة تتحول إلى فراغ يعيش فيه الإنسان.</p></div>
+          <div class="value"><strong>إبداع</strong><p>حلول معمارية جديدة تحترم المكان والهوية.</p></div>
+          <div class="value"><strong>معرفة</strong><p>علم إنشائي وتاريخي ونظري يبني المعماري.</p></div>
+        </div>
+      </div>
+      <figure class="about-img"><img src="images/gallery-9.jpg" alt="لوحة من معرض قسم هندسة العمارة"><figcaption>من معرض أعمال طلاب القسم</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ===== المعرض ===== -->
+  <section class="section section-alt" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="eyebrow"><span></span> معرض الأعمال</p><h2>من لوحات طلابنا</h2></div>
+        <p>مختارات من مشروعات التصميم المعماري لطلاب القسم. اضغط أي لوحة لتكبيرها.</p>
+      </div>
+      <div class="gallery">
+        <figure><img src="images/gallery-1.jpg" alt="لوحة مشروع فيلا"><figcaption>مشروع فيلا سكنية</figcaption></figure>
+        <figure><img src="images/gallery-2.jpg" alt="لوحة تصميم معماري"><figcaption>تصميم معماري</figcaption></figure>
+        <figure><img src="images/gallery-3.jpg" alt="مشروع فيلا"><figcaption>مشروع فيلا</figcaption></figure>
+        <figure><img src="images/gallery-4.jpg" alt="لوحة فيلا"><figcaption>لوحة مشروع</figcaption></figure>
+        <figure><img src="images/gallery-5.jpg" alt="مسقط وواجهة"><figcaption>مسقط وواجهة</figcaption></figure>
+        <figure><img src="images/gallery-6.jpg" alt="مشروع فيلا"><figcaption>المخطط العام للمشروع</figcaption></figure>
+        <figure><img src="images/gallery-7.jpg" alt="لوحة قسم العمارة"><figcaption>من أعمال الفرقة الأولى</figcaption></figure>
+        <figure><img src="images/gallery-8.jpg" alt="مشروع فيلا"><figcaption>مشروع فيلا</figcaption></figure>
+        <figure><img src="images/gallery-9.jpg" alt="لوحة معرض القسم"><figcaption>لوحة معرض القسم</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- أقسام مستقبلية تُضاف هنا بنفس قالب section أعلاه -->
+
+</main>
+
+<footer>
+  <div class="wrap footer-in">
+    <div class="footer-brand">
+      <img src="images/logo.jpg" alt="">
+      <div><strong>قسم هندسة العمارة</strong><small>جامعة الأزهر · كلية الهندسة</small></div>
+    </div>
+    <nav class="footer-links">
+      <a href="#about">عن القسم</a>
+      <a href="#gallery">المعرض</a>
+      <a href="https://t.me/data1st_bot" target="_blank" rel="noopener">بوت الأرشيف</a>
+      <a href="https://t.me/arch_azhar" target="_blank" rel="noopener">قناة الإعلانات</a>
+    </nav>
   </div>
-</section>
+  <div class="wrap footer-bottom">
+    <span>© قسم هندسة العمارة — جامعة الأزهر</span>
+    <span class="sign" dir="ltr">NEGM</span>
+  </div>
+</footer>
 
-<section id="news">
-  <h2>الإعلانات</h2>
-  <p>تابع أحدث إعلانات القسم والمواعيد والامتحانات على قناة إعلانات عمارة الأزهر.</p>
-</section>
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox-close" aria-label="إغلاق">×</button>
+  <img src="" alt="لوحة مكبرة من معرض القسم">
+</div>
 
-<section id="links">
-  <h2>لينكات مهمة</h2>
-  <a class="btn" href="https://t.me/data1st_bot">بوت أرشيف عمارة الأزهر</a>
-  <a class="btn" href="https://t.me/arch_azhar">قناة إعلانات عمارة الأزهر</a>
-</section>
-
-<footer>قسم هندسة العمارة — جامعة الأزهر<br><span>NEGM</span></footer>
 <script>
-// تكبير صورة المعرض عند الضغط عليها
-document.querySelectorAll('.grid img').forEach(img=>img.onclick=()=>window.open(img.src));
+const box = document.getElementById('lightbox');
+const boxImg = box.querySelector('img');
+document.querySelectorAll('.gallery img').forEach(img => {
+  img.addEventListener('click', () => { boxImg.src = img.src; box.hidden = false; });
+});
+box.addEventListener('click', () => { box.hidden = true; boxImg.src = ''; });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { box.hidden = true; boxImg.src = ''; } });
 </script>
 </body>
 </html>
