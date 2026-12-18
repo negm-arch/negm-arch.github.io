@@ -25,7 +25,7 @@
 <header class="nav"><div class="wrap nav-in">
 <a class="brand" href="#home"><img src="images/logo.jpg" alt="شعار قسم هندسة العمارة"><span class="brand-text"><strong>قسم هندسة العمارة</strong><small>جامعة الأزهر</small></span></a>
 <nav class="nav-links" aria-label="التنقل الرئيسي"><a href="#about">عن القسم</a><a href="#gallery">المعرض</a><a href="https://www.facebook.com/Arch.Azhar.Official" target="_blank" rel="noopener">الصفحة الرسمية</a></nav>
-<button class="theme-toggle" id="themeToggle" aria-label="الوضع الليلي">🌙</button>
+<button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي" aria-pressed="false" title="الوضع الليلي"><span class="theme-icon" aria-hidden="true">🌙</span><span class="theme-label">الليلي</span></button>
 <a class="btn btn-dark nav-cta" href="https://t.me/data1st_bot" target="_blank" rel="noopener">بوت الأرشيف</a>
 </div></header>
 <main id="home">
@@ -73,8 +73,10 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.querySelectorAll('[data-count]').forEach(el=>{let t=+el.dataset.count,n=0;let iv=setInterval(()=>{n++;el.textContent=n;if(n>=t)clearInterval(iv)},90)});
 const tt=document.getElementById('themeToggle');
-if(localStorage.theme==='dark'){document.body.classList.add('dark');tt.textContent='☀️'}
-tt.onclick=()=>{document.body.classList.toggle('dark');localStorage.theme=document.body.classList.contains('dark')?'dark':'light';tt.textContent=document.body.classList.contains('dark')?'☀️':'🌙'};
+function paintTheme(){const dark=document.body.classList.contains('dark');tt.querySelector('.theme-icon').textContent=dark?'☀️':'🌙';tt.querySelector('.theme-label').textContent=dark?'النهاري':'الليلي';tt.setAttribute('aria-pressed',dark)}
+if(localStorage.theme==='dark')document.body.classList.add('dark');
+paintTheme();
+tt.onclick=()=>{document.body.classList.toggle('dark');localStorage.theme=document.body.classList.contains('dark')?'dark':'light';paintTheme()};
 const topBtn=document.getElementById('toTop');
 addEventListener('scroll',()=>topBtn.classList.toggle('show',scrollY>600));
 topBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});

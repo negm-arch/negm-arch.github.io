@@ -149,8 +149,20 @@ footer{background:var(--charcoal);color:#c7ccd4;padding:52px 0 0}
 }
 
 /* Enhancements 2026-12-18 */
-.theme-toggle{background:var(--gold-soft);border:1px solid var(--line);border-radius:999px;width:42px;height:42px;cursor:pointer;font-size:18px;transition:transform .3s var(--ease)}
-.theme-toggle:hover{transform:rotate(-12deg) scale(1.08)}
+/* زرار الوضع الليلي — كبسولة غامقة واضحة أعلى الصفحة، لا يُخفى أبداً */
+.theme-toggle{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;position:relative;z-index:2;background:var(--charcoal);color:#fff;border:2px solid var(--gold);border-radius:999px;padding:10px 18px;min-height:46px;cursor:pointer;font-family:'Cairo',sans-serif;font-weight:800;font-size:15px;line-height:1;white-space:nowrap;box-shadow:0 8px 20px rgba(23,25,29,.28);transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s var(--ease),color .3s var(--ease)}
+.theme-toggle .theme-icon{font-size:18px;line-height:1}
+.theme-toggle:hover{transform:translateY(-2px);box-shadow:var(--shadow-gold)}
+.theme-toggle:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+body.dark .theme-toggle{background:var(--gold);color:var(--charcoal);border-color:#d8bc82}
+@media(max-width:640px){
+  .nav-in{gap:12px;padding-top:10px;padding-bottom:10px;flex-wrap:nowrap}
+  .brand{gap:9px;min-width:0}
+  .brand img{width:44px;height:44px;flex:0 0 auto}
+  .brand-text strong{font-size:16px;white-space:nowrap}
+  .brand-text small{font-size:12px}
+  .theme-toggle{padding:9px 14px;min-height:44px;font-size:14px}
+}
 .stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;text-align:center}
 .stats-row div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
 .stats-row strong{display:block;font-family:Cairo,sans-serif;font-size:34px;color:var(--gold-dark)}
