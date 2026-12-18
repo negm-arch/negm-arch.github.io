@@ -25,7 +25,8 @@
 <div class="topbar"><div class="wrap topbar-in"><span>كلية الهندسة — جامعة الأزهر</span><span class="topbar-en" dir="ltr">AL-AZHAR UNIVERSITY · FACULTY OF ENGINEERING</span></div></div>
 <header class="nav"><div class="wrap nav-in">
 <a class="brand" href="#home"><img src="images/logo.jpg" alt="شعار قسم هندسة العمارة"><span class="brand-text"><strong>قسم هندسة العمارة</strong><small>جامعة الأزهر</small></span></a>
-<nav class="nav-links" aria-label="التنقل الرئيسي"><a href="#about">عن القسم</a><a href="#gallery">المعرض</a><a href="https://www.facebook.com/Arch.Azhar.Official" target="_blank" rel="noopener">الصفحة الرسمية</a></nav>
+<nav class="nav-links" aria-label="التنقل الرئيسي"><a href="#about">عن القسم</a><a href="#gallery">المعرض</a><a href="#news">الأخبار</a><a href="#contact">تواصل</a><a href="https://www.facebook.com/Arch.Azhar.Official" target="_blank" rel="noopener">الصفحة الرسمية</a></nav>
+<button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to English">EN</button>
 <button class="theme-toggle" id="themeToggle" aria-label="الوضع الليلي" aria-pressed="false"><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 14.8A8.7 8.7 0 0 1 9.2 3.4a8.7 8.7 0 1 0 11.4 11.4Z"/></svg><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.7v2.1M12 19.2v2.1M2.7 12h2.1M19.2 12h2.1M5.5 5.5l1.5 1.5M17 17l1.5 1.5M18.5 5.5 17 7M7 17l-1.5 1.5"/></svg></button>
 <a class="btn btn-gold nav-cta" href="https://t.me/data1st_bot" target="_blank" rel="noopener">بوت الأرشيف</a>
 </div></header>
@@ -43,17 +44,31 @@
 </div></section>
 <section class="section section-alt reveal" id="gallery"><div class="wrap">
 <div class="section-head"><div><p class="eyebrow"><span></span> معرض الأعمال</p><h2>من لوحات طلابنا</h2></div><p>مختارات من مشروعات التصميم المعماري لطلاب القسم. اضغط أي لوحة لتكبيرها والتنقل بين اللوحات.</p></div>
+<div class="gallery-tools"><input class="gallery-search" id="gallerySearch" type="search" placeholder="ابحث في المعرض... فيلا، مسقط، تصميم" aria-label="بحث في المعرض">
+<button class="filter-btn active" data-filter="الكل">الكل</button><button class="filter-btn" data-filter="فيلا">فيلا</button><button class="filter-btn" data-filter="تصميم">تصميم</button><button class="filter-btn" data-filter="مسقط">مسقط وواجهة</button></div>
+<p class="no-results" id="noResults">لا توجد نتائج مطابقة.</p>
 <div class="gallery">
-<figure><span class="shot"><img loading="lazy" src="images/gallery-1.jpg" alt="لوحة مشروع فيلا"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>مشروع فيلا سكنية</figcaption></figure>
-<figure><span class="shot"><img loading="lazy" src="images/gallery-2.jpg" alt="لوحة تصميم معماري"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>تصميم معماري</figcaption></figure>
-<figure><span class="shot"><img loading="lazy" src="images/gallery-3.jpg" alt="مشروع فيلا"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>مشروع فيلا</figcaption></figure>
-<figure><span class="shot"><img loading="lazy" src="images/gallery-4.jpg" alt="لوحة فيلا"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>لوحة مشروع</figcaption></figure>
-<figure><span class="shot"><img loading="lazy" src="images/gallery-5.jpg" alt="مسقط وواجهة"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>مسقط وواجهة</figcaption></figure>
-<figure><span class="shot"><img loading="lazy" src="images/gallery-6.jpg" alt="مشروع فيلا"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>المخطط العام للمشروع</figcaption></figure>
-<figure><span class="shot"><img loading="lazy" src="images/gallery-7.jpg" alt="لوحة قسم العمارة"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>من أعمال الفرقة الأولى</figcaption></figure>
-<figure><span class="shot"><img loading="lazy" src="images/gallery-8.jpg" alt="مشروع فيلا"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>مشروع فيلا</figcaption></figure>
-<figure><span class="shot"><img loading="lazy" src="images/gallery-9.jpg" alt="لوحة معرض القسم"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>لوحة معرض القسم</figcaption></figure>
+<figure data-type="فيلا"><span class="shot"><img loading="lazy" src="images/gallery-1.jpg" alt="لوحة مشروع فيلا"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>مشروع فيلا سكنية</figcaption></figure>
+<figure data-type="تصميم"><span class="shot"><img loading="lazy" src="images/gallery-2.jpg" alt="لوحة تصميم معماري"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>تصميم معماري</figcaption></figure>
+<figure data-type="فيلا"><span class="shot"><img loading="lazy" src="images/gallery-3.jpg" alt="مشروع فيلا"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>مشروع فيلا</figcaption></figure>
+<figure data-type="تصميم"><span class="shot"><img loading="lazy" src="images/gallery-4.jpg" alt="لوحة فيلا"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>لوحة مشروع</figcaption></figure>
+<figure data-type="مسقط"><span class="shot"><img loading="lazy" src="images/gallery-5.jpg" alt="مسقط وواجهة"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>مسقط وواجهة</figcaption></figure>
+<figure data-type="مسقط"><span class="shot"><img loading="lazy" src="images/gallery-6.jpg" alt="مشروع فيلا"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>المخطط العام للمشروع</figcaption></figure>
+<figure data-type="تصميم"><span class="shot"><img loading="lazy" src="images/gallery-7.jpg" alt="لوحة قسم العمارة"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>من أعمال الفرقة الأولى</figcaption></figure>
+<figure data-type="فيلا"><span class="shot"><img loading="lazy" src="images/gallery-8.jpg" alt="مشروع فيلا"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>مشروع فيلا</figcaption></figure>
+<figure data-type="تصميم"><span class="shot"><img loading="lazy" src="images/gallery-9.jpg" alt="لوحة معرض القسم"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="M15.6 15.6 20.5 20.5"/></svg></span></span><figcaption>لوحة معرض القسم</figcaption></figure>
 </div></div></section>
+<section class="section reveal" id="news"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow"><span></span> الأخبار</p><h2>جديد القسم</h2></div><p>قسم مهيأ لنشر أخبار القسم والندوات والمسابقات والزيارات عند اعتمادها.</p></div>
+<div class="news-grid">
+<article class="news-card"><time>قريباً</time><h3>أخبار القسم</h3><p>مساحة جاهزة للإعلانات والفعاليات بعد اعتمادها من إدارة القسم.</p></article>
+<article class="news-card"><time>قريباً</time><h3>ندوات ومسابقات</h3><p>بطاقات قابلة للتحديث لمواعيد الندوات والمسابقات وأنشطة الطلاب.</p></article>
+<article class="news-card"><time>قريباً</time><h3>مشروع الأسبوع</h3><p>عرض دوري لأعمال الطلاب المميزة من معرض القسم.</p></article>
+</div></div></section>
+<section class="section section-alt reveal" id="contact"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow"><span></span> تواصل</p><h2>تواصل معنا</h2></div><p>واجهة نموذج تواصل جاهزة للربط عند الاعتماد الرسمي.</p></div>
+<form class="contact-form" id="contactForm"><input required placeholder="الاسم" aria-label="الاسم"><input required type="email" placeholder="البريد الإلكتروني" aria-label="البريد الإلكتروني"><textarea required rows="4" placeholder="رسالتك" aria-label="رسالتك"></textarea><button class="btn btn-gold" type="submit">إرسال</button><p id="contactMsg" role="status"></p></form>
+</div></section>
 </main>
 <footer><div class="wrap footer-in">
 <div class="footer-brand"><img src="images/logo.jpg" alt=""><div><strong>قسم هندسة العمارة</strong><small>جامعة الأزهر · كلية الهندسة</small></div></div>
@@ -81,6 +96,55 @@ tt.onclick=()=>{document.body.classList.toggle('dark');localStorage.theme=docume
 const topBtn=document.getElementById('toTop');
 addEventListener('scroll',()=>topBtn.classList.toggle('show',scrollY>600));
 topBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+const search=document.getElementById('gallerySearch'),figs=[...document.querySelectorAll('.gallery figure')];let activeFilter='الكل';
+function applyFilter(){let q=search.value.trim(),shown=0;figs.forEach(f=>{let ok=(activeFilter==='الكل'||f.dataset.type===activeFilter)&&f.textContent.includes(q);f.classList.toggle('hide',!ok);if(ok)shown++});document.getElementById('noResults').style.display=shown?'none':'block'}
+search.addEventListener('input',applyFilter);
+document.querySelectorAll('.filter-btn').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filter-btn').forEach(x=>x.classList.remove('active'));b.classList.add('active');activeFilter=b.dataset.filter;applyFilter()});
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('contactMsg').textContent=document.documentElement.lang==='en'?'Thank you, your message was received in this demo form.':'شكراً، تم استلام رسالتك في النموذج التجريبي.';e.target.reset()});
+
+// AR/EN toggle
+const I18N={
+"كلية الهندسة — جامعة الأزهر":"Faculty of Engineering — Al-Azhar University",
+"قسم هندسة العمارة":"Architecture Department","جامعة الأزهر":"Al-Azhar University",
+"عن القسم":"About","المعرض":"Gallery","الأخبار":"News","تواصل":"Contact","الصفحة الرسمية":"Official Page","بوت الأرشيف":"Archive Bot",
+"حيث تبدأ الفكرة… وتتحول إلى عمارة":"Where the idea begins… and becomes architecture",
+"قسم هندسة":"Architecture","العمارة":"Department",
+"مساحة تجمع الفكرة بالتطبيق: تصميم وإبداع ومعرفة، من أول خط تبدأ رحلة المعماري.":"A space joining idea with practice: design, creativity and knowledge — the architect's journey starts with the first line.",
+"شاهد المعرض":"View the Gallery","تصميم · إبداع · معرفة":"Design · Creativity · Knowledge",
+"لوحات في المعرض":"Boards in the gallery","فرق يخدمها الأرشيف":"Cohorts served by the archive","وصول رقمي للطلاب":"Digital access for students",
+"نصنع الفكرة…":"We shape the idea…","ونبني المستقبل":"and build the future",
+"قسم هندسة العمارة بكلية الهندسة جامعة الأزهر يجمع بين الأصالة والمعاصرة: دراسة أكاديمية رصينة، وتدريب عملي على التصميم، وبيئة تشجع الطالب على الإبداع من أول سنة حتى مشروع التخرج.":"The Architecture Department at Al-Azhar's Faculty of Engineering blends heritage with modernity: rigorous academic study, hands-on design training, and an environment that encourages creativity from the first year to the graduation project.",
+"تصميم":"Design","فكرة واضحة تتحول إلى فراغ يعيش فيه الإنسان.":"A clear idea becomes a space people live in.",
+"إبداع":"Creativity","حلول معمارية جديدة تحترم المكان والهوية.":"New architectural solutions that respect place and identity.",
+"معرفة":"Knowledge","علم إنشائي وتاريخي ونظري يبني المعماري.":"Structural, historical and theoretical knowledge that builds the architect.",
+"من معرض أعمال طلاب القسم":"From the department student exhibition",
+"معرض الأعمال":"Exhibition","من لوحات طلابنا":"From our students' boards",
+"مختارات من مشروعات التصميم المعماري لطلاب القسم. اضغط أي لوحة لتكبيرها والتنقل بين اللوحات.":"Selected architectural design projects by department students. Click any board to enlarge and browse.",
+"الكل":"All","فيلا":"Villa","مسقط وواجهة":"Plan & Elevation","لا توجد نتائج مطابقة.":"No matching results.",
+"مشروع فيلا سكنية":"Residential Villa Project","تصميم معماري":"Architectural Design","مشروع فيلا":"Villa Project","لوحة مشروع":"Project Board","مسقط وواجهة":"Plan & Elevation","المخطط العام للمشروع":"Project Master Plan","من أعمال الفرقة الأولى":"First-Year Student Work","لوحة معرض القسم":"Department Exhibition Board",
+"جديد القسم":"Department Updates","قسم مهيأ لنشر أخبار القسم والندوات والمسابقات والزيارات عند اعتمادها.":"A section ready for department news, seminars, competitions and visits once approved.",
+"قريباً":"Coming soon","أخبار القسم":"Department News","مساحة جاهزة للإعلانات والفعاليات بعد اعتمادها من إدارة القسم.":"Space ready for announcements and events after department approval.",
+"ندوات ومسابقات":"Seminars & Competitions","بطاقات قابلة للتحديث لمواعيد الندوات والمسابقات وأنشطة الطلاب.":"Updatable cards for seminars, competitions and student activities.",
+"مشروع الأسبوع":"Project of the Week","عرض دوري لأعمال الطلاب المميزة من معرض القسم.":"A recurring showcase of outstanding student work.",
+"تواصل معنا":"Contact Us","واجهة نموذج تواصل جاهزة للربط عند الاعتماد الرسمي.":"A contact-form interface ready to connect upon official approval.",
+"إرسال":"Send","قناة الإعلانات":"Announcements Channel","جامعة الأزهر · كلية الهندسة":"Al-Azhar University · Faculty of Engineering",
+"© قسم هندسة العمارة — جامعة الأزهر":"© Architecture Department — Al-Azhar University"
+};
+const ATTRS={"ابحث في المعرض... فيلا، مسقط، تصميم":"Search the gallery... villa, plan, design","الاسم":"Name","البريد الإلكتروني":"Email","رسالتك":"Your message","بحث في المعرض":"Search the gallery","التنقل الرئيسي":"Main navigation","الوضع الليلي":"Dark mode","الوضع النهاري":"Light mode","السابق":"Previous","التالي":"Next","إغلاق":"Close","العودة للأعلى":"Back to top"};
+const orig=new Map();
+function setLang(lang){
+ const en=lang==='en';
+ document.documentElement.lang=en?'en':'ar'; document.documentElement.dir=en?'ltr':'rtl';
+ document.title=en?'Architecture Department — Al-Azhar University':'قسم هندسة العمارة — جامعة الأزهر | Architecture Department, Al-Azhar University';
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ let n; while(n=walker.nextNode()){ if(!orig.has(n)) orig.set(n,n.nodeValue); const t=orig.get(n).trim(); if(I18N[t]) n.nodeValue=en?orig.get(n).replace(t,I18N[t]):orig.get(n); }
+ document.querySelectorAll('[placeholder],[aria-label]').forEach(el=>{['placeholder','aria-label'].forEach(a=>{const v=el.getAttribute(a); if(!v)return; if(!el.dataset['orig'+a.replace('-','')]) el.dataset['orig'+a.replace('-','')]=v; const o=el.dataset['orig'+a.replace('-','')]; if(ATTRS[o]) el.setAttribute(a,en?ATTRS[o]:o);});});
+ const lt=document.getElementById('langToggle'); lt.textContent=en?'عربي':'EN'; lt.setAttribute('aria-label',en?'التبديل إلى العربية':'Switch to English');
+ localStorage.lang=lang;
+}
+document.getElementById('langToggle').onclick=()=>setLang(document.documentElement.lang==='en'?'ar':'en');
+if(localStorage.lang==='en') setLang('en');
 </script>
 </body>
 </html>
